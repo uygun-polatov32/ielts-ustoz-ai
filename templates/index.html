@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ielts Ustoz AI-O`qituvchilar yordamchisi</title>
+    <link rel="stylesheet" href="/static/style.css">
+    </head>
+     <body>
+        <div class="card">
+         <span class="badge">IELTS O`qituvchilari uchun AI</span>   
+         <h1>IELTS Ustoz AI</h1>
+         <p>Mavzuni kiriting va bir necha soniyada tayyor dars tarqatma materialini (.docx)yuklab oling</p>
+
+         <form action="/generate" method="post">
+           <label>IELTS bo`limini tanlang:</label> 
+           <select name="bolim"required>
+            <option value="Reading">Reading(Matn+True/False/NG Test)</option>
+            <option value="Speaking">Speaking(Part 1,2,3 +Band 8.0 lug`at)</option>
+            <option value="Writing">Writing Task 2 (Reja+Akademik iboralar)</option>
+            </select>
+            <label>Dars mavzusi(Ingliz tilida):</label>
+            <input type="text"name="mavzu"placeholder="Masalan:Artificial Intelligience in Education" required>
+            <label>Maqsadli daraja(Band Score):</label>
+            <select name="daraja">
+             <option value="Band 6.0-6.5">Band 6.0-6.5(O`rta)</option>   
+             <option value="Band 7.0-7.5">Band 7.0-7.5(Yuqori)</option>
+             <option value="Band 8.0+">Band 8.0+(Ekspert)</option>
+            </select>
+
+
+                <button type="submit">Tarqatma materialni yuklab olish(.docx)</button>
+             </form>
+             </div>
+             </body>
+             </html>
+
+
+
+    
+
+
+    
+    
+             
+    
+             
+    
+
+
+    
+

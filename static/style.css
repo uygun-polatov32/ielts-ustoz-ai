@@ -1,0 +1,160 @@
+body {
+    background-color: #090d16;
+    color:#f8fafc;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+
+.card {
+    background-color: #111827;
+    padding: 36px;
+    border-radius: 16px;
+    width: 440px;
+    border:1px solid #1f2937;
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.6);
+}
+
+
+.badge {
+    background-color: #1e3a8a;
+    color:#93c5fd;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    display: inline-block;
+    margin-bottom: 12px;
+}
+
+h1 {
+    margin: 0 0 8px 0;
+    font-size: 26px;
+    color:#38bdf8;
+}
+
+p{
+    color:#9ca3af;
+    font-size: 14px;
+    margin-bottom: 24px;
+}
+
+label{
+    display: block;
+    margin-bottom: 6px;
+    font-size: 13px;
+    color:#d1d5db;
+}
+
+
+select,input{
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 18px;
+    border-radius: 8px;
+    border:1px solid #374151;
+    background-color: #1f2937;
+    color:white;
+    box-sizing: border-box;
+}
+
+button{
+    width: 100%;
+    padding: 14px;
+    background: linear-gradient(90deg, #2563eb,#06b6d4);
+    border: none;
+    border-radius: 8px;
+    color:white;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+
+button:hover{
+    opacity: 0.92;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
