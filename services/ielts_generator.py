@@ -12,7 +12,7 @@ if os.path.exists("libs"):
 from google import genai
 from docx import Document
 
-client=genai.Client(api_key=os.environ.get("GEMINI_API_KEY"),
+client=genai.Client(vertexai=True,api_key=os.environ.get("GEMINI_API_KEY"),
 http_options={"timeout":20.0}
 )
 
@@ -47,6 +47,7 @@ def ielts_material_yaratish(bolim: str,mavzu:str,daraja:str)-> str:
     hujjat.save(fayl_yoli)
 
     return fayl_yoli
+
 
 
 
