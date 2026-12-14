@@ -1,10 +1,11 @@
 fastapi
 uvicorn
-google-henai
+google-genai
 python-docx
 python-dotenv
 jinja2
 python-multipart
+
 
 
 
