@@ -3,19 +3,18 @@ import os
 from dotenv import load_dotenv
 
 load_dotenv()
-
+from docx import Document
 
 if os.path.exists("libs"):
 
     sys.path.insert(0, os.path.abspath("libs"))
 import os
 from google import genai
+from google.genai import types
 
-client=genai.Client(api_key=os.environ.get("GEMINI_API_KEY"))
-from docx import Document
-
-client=genai.Client(vertexai=True,api_key=os.environ.get("GEMINI_API_KEY"),
-http_options={"timeout":20.0}
+client=genai.Client(
+    api_key=os.environ.get("GEMINI_API_KEY"),
+    http_options=types.HttpOptions(timeout=120000)
 )
 
 
@@ -51,8 +50,10 @@ def ielts_material_yaratish(bolim: str,mavzu:str,daraja:str)-> str:
     return fayl_yoli
 
 
+
  
  
+
 
 
 
