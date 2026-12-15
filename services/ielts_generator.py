@@ -8,8 +8,10 @@ load_dotenv()
 if os.path.exists("libs"):
 
     sys.path.insert(0, os.path.abspath("libs"))
-
+import os
 from google import genai
+
+client=genai.Client(api_key=os.environ.get("GEMINI_API_KEY"))
 from docx import Document
 
 client=genai.Client(vertexai=True,api_key=os.environ.get("GEMINI_API_KEY"),
@@ -47,6 +49,10 @@ def ielts_material_yaratish(bolim: str,mavzu:str,daraja:str)-> str:
     hujjat.save(fayl_yoli)
 
     return fayl_yoli
+
+
+ 
+ 
 
 
 
